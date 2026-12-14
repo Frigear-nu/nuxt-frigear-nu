@@ -67,7 +67,7 @@
     "@nuxt/eslint": "^1.12.1",
     "@nuxt/eslint-config": "^1.12.1",
     "@nuxt/kit": "^4.5.2",
-    "@nuxt/schema": "^4.5.2",
+    "@nuxt/schema": "^4.7.1",
     "@nuxt/test-utils": "^4.0.0",
     "@playwright/test": "^1.58.2",
     "@types/escape-html": "^1.0.4",
